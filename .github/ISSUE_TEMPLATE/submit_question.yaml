@@ -14,7 +14,7 @@ body:
       label: Installed Versions
       placeholder: >
         % sudo /usr/local/nginx/sbin/nginx -V
-        nginx version: nginx/1.27.0
+        nginx version: nginx/1.30.2
         built by gcc 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04) 
         configure arguments: --add-module=../nginx-module-vts
       description: >	
